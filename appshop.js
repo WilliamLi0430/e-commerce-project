@@ -56,3 +56,15 @@ function showCart() {
   document.querySelector(".pop").style.display = "flex";
 }
 showCart();
+
+function filterByCat(category) {
+  document.querySelectorAll(".card").forEach((card) => {
+    let cardCat = card.getAttribute("date-category");
+    if (cardCat === category || category === "all") {
+      card.style.display = "flex";
+    } else {
+      card.style.display = "none";
+    }
+  });
+}
+filterByCat();
