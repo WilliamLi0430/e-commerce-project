@@ -57,7 +57,7 @@ function showCart() {
 }
 showCart();
 
-function filterByCat(category) {
+/* function filterByCat(category) {
   document.querySelectorAll(".card").forEach((card) => {
     let cardCat = card.getAttribute("date-category");
     if (cardCat === category || category === "all") {
@@ -67,4 +67,4 @@ function filterByCat(category) {
     }
   });
 }
-filterByCat();
+filterByCat(); */
