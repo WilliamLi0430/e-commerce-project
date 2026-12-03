@@ -43,10 +43,11 @@ function inject(item) {
 }
 //reminder to add class to button
 
-function showCart() {
+/* function showCart() {
   document.querySelector(".pop").style.display = "flex";
 }
-showCart();
+showCart(); */
+
 
 const shoppingList = [
     //section one: trims
@@ -86,13 +87,14 @@ let cart = [];
 let price = 0;
 let discount = 1;
 
-const buttons = document.querySelectorAll("button");
-buttons.forEach((buttons) =>
-  buttons.addEventListener("click", function (event) {
-    const itemed = (event.target.closest(".card").getAttribute("data-item"));
+const buttons = document.querySelectorAll(`button`);
+buttons.forEach((button) =>
+  button.addEventListener(`click`, function (event) {
+    const itemed = (event.target.closest(`.card`).getAttribute(`data-item`));
     const select = shoppingList.find((item) =>
       item.name.toLowerCase().startsWith(itemed.toLowerCase())
     );
+    console.log(select);
   }),
 );
 
